@@ -14,6 +14,9 @@ torch
 kokoro>=0.9.4
 soundfile
 
+# --- Modern Floating HUD & OCR Overlay (PySide6) ---
+PySide6-Essentials
+
 # --- Audio + utilities (cross-platform) ---
 numpy
 sounddevice

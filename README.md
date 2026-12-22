@@ -55,7 +55,7 @@ py -3.12 -m pip install kokoro>=0.9.4 soundfile sounddevice numpy pyperclip pyau
 
 Double-click `run_tts_reader.bat` (it will ask for Administrator privileges — needed for global hotkeys).
 
-There is also a **TTS Reader** shortcut in the Start Menu on E1, with the speaker icon from `icon.ico`. To pin it, search "TTS Reader" in Start, right-click it and choose *Pin to taskbar*. The shortcut points at `cmd.exe /c "…\run_tts_reader.bat"`, because Windows won't pin a `.bat` file directly. To recreate it on another machine, make a shortcut with that target, set its icon to `icon.ico` and set Run to *Minimized*.
+There is also a **TTS Reader** shortcut in the Start Menu on E1, with the speaker icon from `icon.ico`. To pin it, open `%APPDATA%\Microsoft\Windows\Start Menu\Programs` in Explorer, right-click the shortcut, choose *Show more options* and then *Pin to taskbar*. Windows doesn't let scripts pin things, so this step has to be done by hand. The shortcut points at `cmd.exe /c "…\run_tts_reader.bat"`, because Windows won't pin a `.bat` file directly. To recreate it on another machine, make a shortcut with that target, set its icon to `icon.ico`.
 
 Or from a terminal (run as Administrator):
 ```
